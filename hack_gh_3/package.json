@@ -1,0 +1,12 @@
+{
+  "name": "hack-github-actions-3",
+  "version": "1.0.0",
+  "description": "Hack 3 optimizado con dependencias locales",
+  "main": "index.html",
+  "scripts": {
+    "build": "html-minifier-terser --collapse-whitespace --remove-comments --minify-js true --minify-css true -o dist/index.html index.html"
+  },
+  "devDependencies": {
+    "html-minifier-terser": "^7.2.0"
+  }
+}
